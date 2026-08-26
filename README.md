@@ -83,3 +83,7 @@ Five cases were written before building anything. Two of them failed on the firs
 - It depends on the Drive folder being reasonably organized. It has handled messy, duplicated, and conflicting files well in testing, but that behavior isn't guaranteed at every folder size.
 - It never sends, submits, or publishes anything on its own, by design, not because the tool to do so is missing. This was a real bug found during testing (Case 5) and fixed by strengthening the refusal instruction.
 - It doesn't use NotebookLM. An earlier version of this pipeline did, but NotebookLM has no API for this kind of ongoing programmatic access, so this version runs entirely inside a Claude Project with a Google Drive connector instead.
+
+## Built with AI
+
+I built this with Claude: it helped me design the instructions, draft this README, and reason through the two failed test cases. What I verified myself: I wrote the five eval cases before building anything, ran each one against real files in my own Drive folder, read every response myself to confirm the citations actually matched the sources, and decided when a fix was good enough to pass.
